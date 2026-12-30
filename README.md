@@ -304,9 +304,9 @@ Username is your wallet address (optionally `address.worker`), password is anyth
 | :--- | :---------- | :------------: | :---- |
 | [NMMiner Solo](https://solobtc.nmminer.com/#/) (primary) | `stratum+tcp://solobtc.nmminer.com:3333` | **No limit** | Default start diff 16384; vardiff goes below 0.0001 on request |
 | [NMMiner Solo](https://au.solobtc.nmminer.com/#/) (AU) | `stratum+tcp://au.solobtc.nmminer.com:3333` | **0.01** | Same pool software; lower requests are clamped to 0.01 |
-| [SoloLuck](https://sololuck.io/) | `stratum+tcp://stratum.sololuck.io:3335` | **1** | Nano tier for CPUs / NerdMiner. `:3333` Lite = 1024, `:4334` Pro = 1048576 |
+| [SoloLuck](https://sololuck.io/) | `stratum+tcp://stratum.sololuck.io:3335` | **0.00005** | Nano tier for CPUs / NerdMiner. Starts at 0.0005 and only drops to 0.00005 if the client sends `mining.suggest_difficulty`; lower requests are clamped to 0.00005. `:3336` Pocket behaves the same, `:3333` Lite = 1024, `:4334` Pro = 1048576 |
 | [BTC PoW Lab](https://btcpowlab-pool.com/) | `stratum+tcp://stratum.btcpowlab-pool.com:3333` | **1** | Hybrid solo, vardiff starts at 1024 and can drop to 1 |
-| [DRPool](https://solo.drminer.xyz/) | `stratum+tcp://solo.drminer.xyz:3333` | **0.001** | Lowest floor here; TLS port `4333` also available |
+| [DRPool](https://solo.drminer.xyz/) | `stratum+tcp://solo.drminer.xyz:3333` | **0.001** | Clamped at 0.001, lower requests are ignored; TLS port `4333` also available |
 
 #### DigiByte (DGB)
 
